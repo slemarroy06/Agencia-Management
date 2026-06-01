@@ -1,0 +1,86 @@
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmCaja.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmReportes.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Properties.Resources.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.exe
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.deps.json
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.runtimeconfig.json
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIO.F2ED6AA7.Up2Date
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\refint\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\ref\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAuto.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmLogin.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.FrmMenu.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAutoDetalle.resources
+C:\Users\Lenovo\source\repos\Códgios C#\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmBuscarCliente.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAuto.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAutoDetalle.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmBuscarCliente.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmCaja.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmLogin.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.FrmMenu.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmReportes.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Properties.Resources.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.GenerateResource.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.exe
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.deps.json
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIO.F2ED6AA7.Up2Date
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\refint\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3.1.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\ref\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FormAgregarCliente.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FormAgregarCliente.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAuto.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmAutoDetalle.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmBuscarCliente.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmCaja.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmLogin.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.FrmMenu.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Formularios.FrmReportes.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3._1.Properties.Resources.resources
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.GenerateResource.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\refint\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\CONCESIONARIA3.1.exe
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\CONCESIONARIA3.1.deps.json
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\CONCESIONARIA3.1.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\CONCESIONARIA3.1.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\CONCESIONARIA3.1.pdb
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIO.F2ED6AA7.Up2Date
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\CONCESIONARIA3.1.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Escritorio\CONCESIONARIA3.1 - copia (2)\obj\Debug\net10.0-windows\ref\CONCESIONARIA3.1.dll
